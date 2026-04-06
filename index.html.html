@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReNova Developments | Home Reconstructions & New Builds</title>
+  <style>
+    /* --- Base styles --- */
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Segoe UI", sans-serif; }
+    body { color: #333; line-height: 1.6; scroll-behavior: smooth; }
+    header { background: #1e293b; color: #fff; position: fixed; top: 0; width: 100%; z-index: 1000; }
+    nav { display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; }
+    .logo { font-size: 1.3rem; font-weight: 700; letter-spacing: 1px; }
+    nav a { color: #fff; text-decoration: none; margin-left: 1rem; font-weight: 500; }
+    nav a:hover { color: #fbbf24; }
+
+    section { padding: 6rem 2rem; max-width: 1000px; margin: auto; }
+    h2 { text-align: center; margin-bottom: 1.5rem; color: #1e293b; }
+    p { margin-bottom: 1rem; }
+
+    /* --- Hero --- */
+    .hero { 
+      height: 90vh; 
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.6)),
+        url('[images.unsplash.com](https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1500&q=60)') center/cover no-repeat; 
+      color: #fff; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
+      padding: 0 1rem; 
+    }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+    .hero p { max-width: 600px; margin-bottom: 2rem; }
+    .btn { background: #fbbf24; color: #000; padding: 0.8rem 1.5rem; border-radius: 4px; text-decoration: none; font-weight: 600; }
+    .btn:hover { background: #fde68a; }
+
+    /* --- Services --- */
+    .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin-top: 2rem; }
+    .service { background: #f1f5f9; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+    .service h3 { color: #1e293b; margin-bottom: 0.5rem; }
+
+    /* --- Projects --- */
+    .projects img { width: 100%; border-radius: 6px; object-fit: cover; }
+    .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+
+    /* --- Testimonials --- */
+    .testimonials p.quote { font-style: italic; background: #f8fafc; padding: 1rem; border-left: 4px solid #fbbf24; margin: 1rem 0; }
+
+    /* --- Contact --- */
+    form { display: grid; gap: 0.8rem; max-width: 500px; margin: 2rem auto; }
+    input, textarea { padding: 0.7rem; border: 1px solid #ccc; border-radius: 4px; width: 100%; }
+    button { background: #1e293b; color: #fff; padding: 0.8rem; border: none; border-radius: 4px; cursor: pointer; }
+    button:hover { background: #334155; }
+
+    /* --- Footer --- */
+    footer { text-align: center; background: #1e293b; color: #fff; padding: 1.5rem; margin-top: 3rem; }
+
+    /* --- Spacing fix for fixed header --- */
+    .spacer { height: 60px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">ReNova Developments</div>
+      <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="spacer" id="home"></div>
+
+  <section class="hero">
+    <h1>Transforming Homes. Building Futures.</h1>
+    <p>Expert reconstruction and new development services that bring your vision to life with craftsmanship and care.</p>
+    <a href="#contact" class="btn">Get a Free Quote</a>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>ReNova Developments combines design excellence with practical project management to deliver residential transformations and new builds across the region.</p>
+    <p>With over 15 years of experience, our dedicated team handles every detail—design, permits, construction, and finishing—ensuring quality and lasting value.</p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service">
+        <h3>🏠 Home Reconstruction</h3>
+        <p>We restore and refine existing homes—revitalizing interiors, extending spaces, and enhancing comfort and efficiency.</p>
+      </div>
+      <div class="service">
+        <h3>🏗️ New Developments</h3>
+        <p>From blueprint to final inspection, our builders deliver new homes with precision and creativity.</p>
+      </div>
+      <div class="service">
+        <h3>🪚 Design & Planning</h3>
+        <p>We collaborate closely with architects and clients to translate your ideas into actionable building plans.</p>
+      </div>
+      <div class="service">
+        <h3>♻️ Sustainable Upgrades</h3>
+        <p>Energy‑efficient materials, smart technology, and eco‑friendly builds that stand the test of time.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Featured Projects</h2>
+    <div class="projects-grid projects">
+      <img src="[images.unsplash.com](https://images.unsplash.com/photo-1599423300746-b62533397364?auto=format&fit=crop&w=800&q=60)" alt="Modern home exterior">
+      <img src="[images.unsplash.com](https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=60)" alt="Bright kitchen renovation">
+      <img src="[images.unsplash.com](https://images.unsplash.com/photo-1560448070-4328a31f47e2?auto=format&fit=crop&w=800&q=60)" alt="Living room makeover">
+    </div>
+  </section>
+
+  <section id="testimonials">
+    <h2>Testimonials</h2>
+    <p class="quote">“ReNova made our dream home a reality. The team was professional and attentive from start to finish.” — <strong>Megan R.</strong></p>
+    <p class="quote">“Exceptional craftsmanship and communication. They turned our renovation into a smooth, enjoyable experience.” — <strong>James L.</strong></p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p style="text-align:center;">Ready to start your project? Get in touch for a free consultation.</p>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Email Address" required />
+      <textarea rows="5" placeholder="Tell us about your project..."></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2024 ReNova Developments | Austin TX | info@renovadevelopments.com</p>
+  </footer>
+</body>
+</html>
